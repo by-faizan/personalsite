@@ -8,7 +8,7 @@ export const GALLERY_PROJECTS_QUERY = defineQuery(
     fit,
     imagePadding,
     "backgroundColorHex": backgroundColor.hex
-  }`
+  }`,
 );
 
 export const SITE_SETTINGS_QUERY = defineQuery(
@@ -18,6 +18,20 @@ export const SITE_SETTINGS_QUERY = defineQuery(
     ctaLabel,
     whoIHelpHeading,
     whoIHelpAudience,
-    whoIHelpDescription
-  }`
+    whoIHelpDescription,
+    adHeadline,
+    adSubheadline,
+    adCtaLabel,
+    howItWorks
+  }`,
+);
+
+export const WORK_PROJECTS_QUERY = defineQuery(
+  `*[_type == "workProject" && defined(video.asset)] | order(order asc){
+    _id,
+    title,
+    tag,
+    "videoUrl": video.asset->url,
+    "posterUrl": poster.asset->url + "?w=1280&fm=jpg&q=80"
+  }`,
 );

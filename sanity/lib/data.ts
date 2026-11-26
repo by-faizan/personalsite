@@ -1,7 +1,11 @@
 import type { SanityImageSource } from "@sanity/image-url";
 
 import { client } from "./client";
-import { GALLERY_PROJECTS_QUERY, SITE_SETTINGS_QUERY } from "./queries";
+import {
+  GALLERY_PROJECTS_QUERY,
+  SITE_SETTINGS_QUERY,
+  WORK_PROJECTS_QUERY,
+} from "./queries";
 
 export type GalleryProject = {
   _id: string;
@@ -19,6 +23,10 @@ export type SiteSettings = {
   whoIHelpHeading?: string;
   whoIHelpAudience?: string;
   whoIHelpDescription?: string;
+  adHeadline?: string;
+  adSubheadline?: string;
+  adCtaLabel?: string;
+  howItWorks?: string[];
 };
 
 export async function getGalleryProjects(): Promise<GalleryProject[] | null> {
@@ -29,4 +37,17 @@ export async function getGalleryProjects(): Promise<GalleryProject[] | null> {
 export async function getSiteSettings(): Promise<SiteSettings | null> {
   if (!client) return null;
   return client.fetch(SITE_SETTINGS_QUERY, {}, { cache: "no-store" });
+}
+
+export type WorkProject = {
+  _id: string;
+  title: string;
+  tag?: string;
+  videoUrl: string;
+  posterUrl?: string;
+};
+
+export async function getWorkProjects(): Promise<WorkProject[] | null> {
+  if (!client) return null;
+  return client.fetch(WORK_PROJECTS_QUERY, {}, { cache: "no-store" });
 }

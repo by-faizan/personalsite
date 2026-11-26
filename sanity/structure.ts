@@ -8,12 +8,10 @@ export const structure: StructureResolver = (S) =>
         .title("Site Settings")
         .id("siteSettings")
         .child(
-          S.document()
-            .schemaType("siteSettings")
-            .documentId("siteSettings")
+          S.document().schemaType("siteSettings").documentId("siteSettings"),
         ),
       S.divider(),
       ...S.documentTypeListItems().filter(
-        (item) => item.getId() !== "siteSettings"
+        (item) => item.getId() !== "siteSettings",
       ),
     ]);

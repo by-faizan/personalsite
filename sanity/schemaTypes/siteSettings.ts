@@ -9,18 +9,21 @@ export const siteSettings = defineType({
   fields: [
     defineField({
       name: "heroHeadline",
+      hidden: true, // superseded by the ad* fields below
       title: "Headline (H1)",
       type: "string",
       validation: (Rule) => Rule.required(),
     }),
     defineField({
       name: "heroSubheadline",
+      hidden: true, // superseded by the ad* fields below
       title: "Subheadline",
       type: "text",
       rows: 2,
     }),
     defineField({
       name: "ctaLabel",
+      hidden: true, // superseded by the ad* fields below
       title: "CTA button text",
       type: "string",
       initialValue: "Book A Call",
@@ -48,8 +51,41 @@ export const siteSettings = defineType({
       initialValue:
         "who want to become more credible and don\u2019t have 3 months to wait for their new direction & website",
     }),
+    defineField({
+      name: "adHeadline",
+      title: "Headline (H1)",
+      type: "string",
+      initialValue:
+        "Turn your best-performing static ad into motion video in 72 hours",
+    }),
+    defineField({
+      name: "adSubheadline",
+      title: "Subheadline",
+      type: "text",
+      rows: 3,
+      initialValue:
+        "Send us a static ad that\u2019s performing. In 72-90 hours, you get a story-based motion version that shows how your product works, not just what it looks like.",
+    }),
+    defineField({
+      name: "adCtaLabel",
+      title: "CTA button text",
+      type: "string",
+      initialValue: "Send your AD",
+    }),
+    defineField({
+      name: "howItWorks",
+      title: "How it works — steps",
+      description: "Shown as a numbered list under “Who I help?”.",
+      type: "array",
+      of: [{ type: "string" }],
+      initialValue: [
+        "Send your best static ad",
+        "We write a short script, add voiceover & animate it.",
+        "Get your 10 to 20 sec video ad within 72 - 90 hours",
+      ],
+    }),
   ],
   preview: {
-    select: { title: "heroHeadline" },
+    select: { title: "adHeadline" },
   },
 });

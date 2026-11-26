@@ -12,12 +12,17 @@ type ColorValue = {
 
 export function GalleryCardPreview() {
   const image = useFormValue(["image"]) as ImageValue | undefined;
-  const backgroundColor = useFormValue(["backgroundColor"]) as ColorValue | undefined;
+  const backgroundColor = useFormValue(["backgroundColor"]) as
+    ColorValue | undefined;
   const fit = (useFormValue(["fit"]) as string) || "cover";
   const imagePadding = (useFormValue(["imagePadding"]) as number) ?? 8;
 
   const bg = backgroundColor?.hex || "#313844";
-  const imageUrl = image?.asset?._ref ? urlFor(image as never).width(700).url() : undefined;
+  const imageUrl = image?.asset?._ref
+    ? urlFor(image as never)
+        .width(700)
+        .url()
+    : undefined;
 
   return (
     <div style={{ maxWidth: 460 }}>
