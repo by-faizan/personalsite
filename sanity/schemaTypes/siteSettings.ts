@@ -56,7 +56,7 @@ export const siteSettings = defineType({
       title: "Headline (H1)",
       type: "string",
       initialValue:
-        "Turn your best-performing static ad into motion video in 72 hours",
+        "Turn your best-performing static ads into motion videos in 72 hours",
     }),
     defineField({
       name: "adSubheadline",

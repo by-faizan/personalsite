@@ -4,6 +4,12 @@ export const MAILTO =
 export const CTA_INTERACTION =
   "cursor-pointer select-none bg-[#2a7bf4] font-medium text-white transition-[background-color,transform] duration-200 ease-out hover:scale-[1.03] hover:bg-[#428af5] active:scale-[0.97] active:bg-[#0d69f2]";
 
+export const GRADIENT_BG =
+  "linear-gradient(90deg, #cffa9d 0%, #ffc7c8 52%, #9dc2fa 100%)";
+
+export const CTA_GRADIENT =
+  "cursor-pointer select-none font-semibold text-[#22272f] transition-[filter,transform] duration-200 ease-out hover:scale-[1.03] hover:brightness-105 active:scale-[0.97] active:brightness-95";
+
 export type WhoIHelp = {
   heading: string;
   audience: string;
@@ -32,7 +38,7 @@ export type HeroCopy = {
 };
 
 export const DEFAULT_HERO: HeroCopy = {
-  headline: "Turn your best-performing static ad into motion video in 72 hours",
+  headline: "Turn your best-performing static ads into motion videos in 72 hours",
   subheadline:
     "Send us a static ad that\u2019s performing. In 72-90 hours, you get a story-based motion version that shows how your product works, not just what it looks like.",
   cta: "Send your AD",

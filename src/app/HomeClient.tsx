@@ -4,7 +4,8 @@ import Image from "next/image";
 import { motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import {
-  CTA_INTERACTION,
+  CTA_GRADIENT,
+  GRADIENT_BG,
   DEFAULT_HERO,
   DEFAULT_WHO_I_HELP,
   DEFAULT_WORK,
@@ -40,7 +41,7 @@ export default function HomeClient({
               </div>
 
               <div className="flex w-full flex-col items-start justify-center gap-4">
-                <h1 className="w-full text-[24px] font-medium leading-[1.1] tracking-[-0.96px] text-white">
+                <h1 className="w-full text-[28px] font-medium leading-[1.1] tracking-[-1.12px] text-white">
                   {hero.headline}
                 </h1>
                 <p className="w-full text-sm font-medium leading-[1.5] tracking-[-0.28px] text-[#949ca6]">
@@ -51,7 +52,8 @@ export default function HomeClient({
             <div className="flex items-start gap-2">
               <a
                 href={MAILTO}
-                className={`${CTA_INTERACTION} rounded-[18px] px-4 py-2 text-sm leading-5 tracking-[-0.28px]`}
+                style={{ backgroundImage: GRADIENT_BG }}
+                className={`${CTA_GRADIENT} rounded-[18px] px-4 py-2 text-sm leading-5 tracking-[-0.28px]`}
               >
                 {hero.cta}
               </a>
