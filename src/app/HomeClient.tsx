@@ -9,7 +9,7 @@ import {
   DEFAULT_HERO,
   DEFAULT_WHO_I_HELP,
   DEFAULT_WORK,
-  MAILTO,
+  AD_MAILTO,
   type HeroCopy,
   type WhoIHelp,
   type WorkItem,
@@ -51,7 +51,7 @@ export default function HomeClient({
             </div>
             <div className="flex items-start gap-2">
               <a
-                href={MAILTO}
+                href={AD_MAILTO}
                 style={{ backgroundImage: GRADIENT_BG }}
                 className={`${CTA_GRADIENT} rounded-[18px] px-4 py-2 text-sm leading-5 tracking-[-0.28px]`}
               >
