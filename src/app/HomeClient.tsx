@@ -4,8 +4,7 @@ import Image from "next/image";
 import { motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import {
-  CTA_GRADIENT,
-  GRADIENT_BG,
+  CTA_ORANGE,
   DEFAULT_HERO,
   DEFAULT_WHO_I_HELP,
   DEFAULT_WORK,
@@ -25,12 +24,12 @@ export default function HomeClient({
   work?: WorkItem[];
 }) {
   return (
-    <div className="flex min-h-screen w-full flex-col items-start bg-[#333b47] lg:h-screen lg:flex-row lg:overflow-hidden">
-      <div className="flex w-full shrink-0 flex-col overflow-hidden lg:h-full lg:w-[458px] lg:border-r lg:border-[#22272f]">
+    <div className="flex min-h-screen w-full flex-col items-start bg-[#e5e5e5] lg:h-screen lg:flex-row lg:overflow-hidden">
+      <div className="flex w-full shrink-0 flex-col overflow-hidden lg:h-full lg:w-[420px] lg:border-r lg:border-[#d3d3d3]">
         <div className="flex w-full flex-1 flex-col justify-between px-4 pb-6 pt-9 lg:px-9">
           <div className="flex flex-col items-start justify-center gap-6">
             <div className="flex w-full flex-col items-start gap-4">
-              <div className="relative size-[35px] shrink-0 overflow-hidden rounded-lg bg-[#8290a5]">
+              <div className="relative size-[35px] shrink-0 overflow-hidden rounded-lg bg-[#c9ced6]">
                 <Image
                   src="/profile.png"
                   alt="Faizan"
@@ -41,10 +40,10 @@ export default function HomeClient({
               </div>
 
               <div className="flex w-full flex-col items-start justify-center gap-4">
-                <h1 className="w-full text-[28px] font-medium leading-[1.1] tracking-[-1.12px] text-white">
+                <h1 className="w-full text-[24px] font-medium leading-[1.1] tracking-[-0.96px] text-[#171717]">
                   {hero.headline}
                 </h1>
-                <p className="w-full text-sm font-medium leading-[1.5] tracking-[-0.28px] text-[#949ca6]">
+                <p className="w-full text-sm font-medium leading-[1.5] tracking-[-0.14px] text-[#9098a2]">
                   {hero.subheadline}
                 </p>
               </div>
@@ -52,8 +51,7 @@ export default function HomeClient({
             <div className="flex items-start gap-2">
               <a
                 href={AD_MAILTO}
-                style={{ backgroundImage: GRADIENT_BG }}
-                className={`${CTA_GRADIENT} rounded-[18px] px-4 py-2 text-sm leading-5 tracking-[-0.28px]`}
+                className={`${CTA_ORANGE} rounded-[18px] px-4 py-2 text-sm leading-5 tracking-[-0.28px]`}
               >
                 {hero.cta}
               </a>
@@ -61,28 +59,28 @@ export default function HomeClient({
           </div>
 
           <div className="flex flex-col items-start justify-end pt-6 lg:pt-4">
-            <div className="flex w-full flex-col items-start gap-6 pt-4 text-sm tracking-[-0.28px]">
-              <div className="flex w-full flex-col items-start gap-2">
-                <h2 className="font-semibold leading-[1.5] text-[#949ca6]">
+            <div className="flex w-full flex-col items-start gap-2 text-xs tracking-[-0.24px]">
+              <div className="flex w-full flex-col items-start gap-2 pt-4">
+                <h2 className="font-semibold leading-[1.5] text-[#a8a8a8]">
                   {whoIHelp.heading}
                 </h2>
-                <p className="font-medium leading-[1.5] text-white">
+                <p className="font-medium leading-[1.5] text-[#171717]">
                   {whoIHelp.audience}
                   {whoIHelp.description && (
                     <>
                       {" "}
-                      <span className="text-[#949ca6]">
+                      <span className="text-[#9098a2]">
                         {whoIHelp.description}
                       </span>
                     </>
                   )}
                 </p>
               </div>
-              <div className="flex w-full flex-col items-start gap-2">
-                <h2 className="font-medium leading-[1.5] text-[#949ca6]">
+              <div className="flex w-full flex-col items-start gap-2 pt-4">
+                <h2 className="font-semibold leading-[1.5] text-[#868686]">
                   How it works:
                 </h2>
-                <ol className="list-inside list-decimal font-medium leading-[1.8] text-white">
+                <ol className="list-outside list-decimal pl-[18px] font-medium leading-[1.5] text-[#171717]">
                   {hero.steps.map((step) => (
                     <li key={step}>{step}</li>
                   ))}
@@ -95,7 +93,7 @@ export default function HomeClient({
         <SiteFooter className="hidden lg:flex" />
       </div>
 
-      <div className="relative min-h-[560px] w-full flex-1 overflow-y-auto bg-[#22272f] lg:h-full">
+      <div className="relative min-h-[560px] w-full flex-1 overflow-y-auto bg-[#e0e0e0] lg:h-full">
         <motion.div
           initial={{ y: 40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -113,10 +111,10 @@ export default function HomeClient({
 function SiteFooter({ className = "" }: { className?: string }) {
   return (
     <footer
-      className={`w-full items-center justify-center border-t border-[#4d5461] bg-[#333b47] px-4 py-4 lg:px-9 ${className}`}
+      className={`w-full items-center justify-center border-t border-[#d3d3d3] bg-[#ededed] px-4 py-4 lg:px-9 ${className}`}
     >
       <div className="flex w-full max-w-[1400px] items-center justify-between">
-        <p className="text-xs leading-[16.8px] text-white">
+        <p className="text-xs leading-[16.8px] text-[#171717]">
           Copyright @project-faizan
         </p>
         <a
@@ -259,7 +257,7 @@ function WorkVideo({ item }: { item: WorkItem }) {
         </svg>
       </button>
       <div className="absolute inset-x-0 bottom-0 h-1 bg-white/20">
-        <div ref={bar} className="h-full w-0 bg-[#2a7bf4]" />
+        <div ref={bar} className="h-full w-0 bg-[#ff6323]" />
       </div>
     </div>
   );
@@ -267,29 +265,39 @@ function WorkVideo({ item }: { item: WorkItem }) {
 
 function WorkSection({ work }: { work: WorkItem[] }) {
   return (
-    <section className="px-4 py-8 lg:px-6 lg:py-12">
-      <div className="mx-auto flex w-full max-w-[776px] flex-col gap-4">
-        <p className="text-[10px] font-medium uppercase leading-4 text-white">
+    <section className="px-4 py-8 lg:px-12 lg:py-8">
+      <div className="mx-auto flex w-full max-w-[896px] flex-col gap-4">
+        <p className="w-fit bg-[#ededed] px-2 py-1 text-[10px] font-medium uppercase leading-[1.5] tracking-[-0.2px] text-[#171717]">
           /Work
         </p>
-        <div className="flex flex-col gap-8">
-          {work.map((item) => (
-            <article key={item.id} className="flex w-full flex-col gap-4">
-              <div className="flex flex-wrap items-center gap-3">
-                <h2 className="text-[20px] font-medium leading-[1.2] tracking-[-0.4px] text-white">
-                  {item.title}
-                </h2>
-                {item.tag && (
-                  <p className="w-fit whitespace-nowrap rounded-full bg-[#4d5461] px-2 py-1 text-[10px] font-medium leading-4 text-white">
-                    {item.tag}
-                  </p>
-                )}
-              </div>
-              <div className="aspect-video w-full overflow-hidden bg-[#333b47]">
-                <WorkVideo item={item} />
-              </div>
-            </article>
-          ))}
+        <div className="flex flex-col gap-6">
+          {work.map((item) => {
+            const [name, ...rest] = item.title.split(":");
+            return (
+              <article key={item.id} className="flex w-full flex-col gap-4">
+                <div className="flex flex-wrap items-end gap-4">
+                  <h2 className="text-[18px] font-medium leading-[1.1] tracking-[-0.72px] text-[#171717]">
+                    {rest.length ? (
+                      <>
+                        <span className="font-semibold">{name}</span>:
+                        {rest.join(":")}
+                      </>
+                    ) : (
+                      item.title
+                    )}
+                  </h2>
+                  {item.tag && (
+                    <p className="w-fit whitespace-nowrap bg-[#ededed] px-2 py-1 text-[9px] font-medium leading-3 tracking-[-0.09px] text-[#171717]">
+                      {item.tag}
+                    </p>
+                  )}
+                </div>
+                <div className="aspect-video w-full overflow-hidden bg-[#ccc]">
+                  <WorkVideo item={item} />
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

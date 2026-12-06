@@ -12,8 +12,8 @@ export const AD_MAILTO = `mailto:faizanmotionss@gmail.com?subject=${encodeURICom
 export const GRADIENT_BG =
   "linear-gradient(90deg, #cffa9d 0%, #ffc7c8 52%, #9dc2fa 100%)";
 
-export const CTA_GRADIENT =
-  "cursor-pointer select-none font-semibold text-[#22272f] transition-[filter,transform] duration-200 ease-out hover:scale-[1.03] hover:brightness-105 active:scale-[0.97] active:brightness-95";
+export const CTA_ORANGE =
+  "cursor-pointer select-none bg-[#ff6323] font-semibold text-[#e5e5e5] transition-[background-color,transform] duration-200 ease-out hover:scale-[1.03] hover:bg-[#ff7541] active:scale-[0.97] active:bg-[#e8561b]";
 
 export type WhoIHelp = {
   heading: string;
@@ -44,14 +44,14 @@ export type HeroCopy = {
 
 export const DEFAULT_HERO: HeroCopy = {
   headline:
-    "Turn your best-performing static ads into motion videos in 72 hours",
+    "Turn your best-performing static ads into motion graphics ads to increase your CTR",
   subheadline:
-    "Send us a static ad that\u2019s performing. In 72-90 hours, you get a story-based motion version that shows how your product works, not just what it looks like.",
+    "Send us a static ad that\u2019s performing. In 3 days, you get a story-based motion version that shows how your product works, not just what it looks like.",
   cta: "Send your AD",
   steps: [
     "Send your best static ad",
     "We write a short script, add voiceover & animate it.",
-    "Get your 10 to 20 sec video ad within 72 - 90 hours",
+    "Get your 10 to 20 sec motion graphics ad within 4 days",
   ],
 };
 
@@ -67,7 +67,7 @@ export const DEFAULT_WORK: WorkItem[] = [
   },
   {
     id: "loom",
-    title: "Loom: Screen-Recoding Tool",
+    title: "Loom: Screen Recording Tool",
     tag: "Self-initiated project",
     video: "/work/loom.v2.mp4",
     poster: "/work/loom.jpg",

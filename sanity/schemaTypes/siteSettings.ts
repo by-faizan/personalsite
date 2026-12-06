@@ -56,7 +56,7 @@ export const siteSettings = defineType({
       title: "Headline (H1)",
       type: "string",
       initialValue:
-        "Turn your best-performing static ads into motion videos in 72 hours",
+        "Turn your best-performing static ads into motion graphics ads to increase your CTR",
     }),
     defineField({
       name: "adSubheadline",
@@ -64,7 +64,7 @@ export const siteSettings = defineType({
       type: "text",
       rows: 3,
       initialValue:
-        "Send us a static ad that\u2019s performing. In 72-90 hours, you get a story-based motion version that shows how your product works, not just what it looks like.",
+        "Send us a static ad that\u2019s performing. In 3 days, you get a story-based motion version that shows how your product works, not just what it looks like.",
     }),
     defineField({
       name: "adCtaLabel",
@@ -81,7 +81,7 @@ export const siteSettings = defineType({
       initialValue: [
         "Send your best static ad",
         "We write a short script, add voiceover & animate it.",
-        "Get your 10 to 20 sec video ad within 72 - 90 hours",
+        "Get your 10 to 20 sec motion graphics ad within 4 days",
       ],
     }),
   ],

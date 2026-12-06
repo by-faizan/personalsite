@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #22272f;
-  --foreground: #ededed;
+  --background: #e5e5e5;
+  --foreground: #171717;
 }
 
 @theme inline {
@@ -13,7 +13,7 @@
 }
 
 html {
-  background: #22272f;
+  background: #e5e5e5;
 }
 
 body {
@@ -55,10 +55,10 @@ body {
   body {
     background-image: linear-gradient(
       to right,
-      #333b47 0,
-      #333b47 458px,
-      #22272f 458px,
-      #22272f 100%
+      #e5e5e5 0,
+      #e5e5e5 420px,
+      #e0e0e0 420px,
+      #e0e0e0 100%
     );
     background-repeat: no-repeat;
     background-attachment: fixed;
